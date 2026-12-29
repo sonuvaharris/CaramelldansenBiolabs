@@ -1,7 +1,7 @@
 data:extend({
 	{
 		type = "int-setting",
-		name = "caramelldansenlabsall_volume",
+		name = "caramelldansenbiolabs_volume",
 		setting_type = "startup",
 		default_value = 100,
 		minimum_value = 0,
@@ -10,7 +10,7 @@ data:extend({
 	},
     {
         type = "bool-setting",
-        name = "caramelldansenlabsall_limit",
+        name = "caramelldansenbiolabs_limit",
         setting_type = "startup",
         default_value = true,
     },

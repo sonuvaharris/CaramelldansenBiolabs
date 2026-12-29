@@ -15,4 +15,3 @@ data:extend({
         default_value = true,
     },
 })
-

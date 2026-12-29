@@ -4,7 +4,7 @@ local settingLimit = settings.startup["caramelldansenbiolabs_limit"].value
 local working_sound = {
 	sound = {
 		filename = "__CaramelldansenBiolabs__/sounds/CaramelldansenLabs.ogg",
-		volume = (settingVolume / 100) * 0.8,
+		volume = settingVolume * 0.008,
 		preload = true
 	},
 	idle_sound = { filename = "__base__/sound/idle1.ogg", volume = 0.6 },
@@ -19,4 +19,3 @@ if settingLimit then
 end
 
 data.raw["lab"]["biolab"].working_sound = working_sound
-

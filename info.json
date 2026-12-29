@@ -1,9 +1,0 @@
-{
-  "name": "CaramelldansenBiolabs",
-  "version": "2.0.1",
-  "title": "CaramelldansenBiolabs",
-  "author": "sonu",
-  "factorio_version": "2.0",
-  "dependencies": ["base >= 2.0", "space-age >=2.0"],
-  "description": "Turns your Biolabs into a Rave with a touch of Caramelldansen. Based on the original mod by Flux, includes fixed "
-}

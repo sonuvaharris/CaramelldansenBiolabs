@@ -5,5 +5,5 @@
   "author": "sonuvaharris",
   "factorio_version": "2.0",
   "dependencies": ["base >= 2.0", "space-age >=2.0"],
-  "description": "Turns your Research Labs into a Rave with a touch of Caramelldansen"
+  "description": "Turns your Biolabs into a Rave with a touch of Caramelldansen"
 }
